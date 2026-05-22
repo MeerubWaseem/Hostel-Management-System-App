@@ -1,6 +1,9 @@
-<h1 style="font-size:55px;">🏨 Hostel Management System GUI App</h1>
 
-A comprehensive Windows-based GUI application designed to streamline hostel administration.
+<h1 align="center">🏨 Hostel Management System</h1>
+<h3 align="center">A comprehensive Windows-based GUI application designed to streamline hostel administration.</h3>
+
+
+
 
 <h1 style="font-size:20px;">Project Overview:</h1>
 
